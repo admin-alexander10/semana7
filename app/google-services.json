@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "904851258834",
+    "project_id": "semana7-a345b",
+    "storage_bucket": "semana7-a345b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:904851258834:android:a73108c4909e0ed34e9c0b",
+        "android_client_info": {
+          "package_name": "com.example.semana7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDce8b3ba_gBGCGtHPfonWOdnNGurOQtpg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
